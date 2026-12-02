@@ -1,0 +1,199 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Registration Confirmation &amp; My Registrations — CampusConnect</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'violet': '#6D5EF8',
+        'violet-hover': '#5543DF',
+        'violet-container': '#F3EEFF',
+        'on-violet-container': '#2600A1',
+        'background': '#F8FAFC',
+        'surface': '#FFFFFF',
+        'surface-muted': '#F1F5F9',
+        'navy': '#111827',
+        'slate': '#475569',
+        'slate-muted': '#6A788D',
+        'outline': '#E2E8F0',
+        'outline-strong': '#CBD5E1',
+        'emerald': '#10B981',
+        'emerald-dark': '#006C49',
+        'emerald-container': '#E6FAF2',
+        'coral': '#F97360',
+        'coral-dark': '#A8382A',
+        'coral-container': '#FFEDEA',
+        'white': '#FFFFFF',
+        'disabled-bg': '#E2E8F0',
+        'disabled-text': '#475569',
+      },
+      borderRadius: {
+        'button': '8px',
+        'card': '12px',
+        'lg': '16px',
+        'full': '9999px',
+      },
+      spacing: {
+        'xs': '4px',
+        'sm': '8px',
+        'md': '16px',
+        'lg': '24px',
+        'xl': '32px',
+        '2xl': '48px',
+      },
+      fontFamily: {
+        'display': ['"Alata"', 'sans-serif'],
+        'headline': ['"Alata"', 'sans-serif'],
+        'title': ['"Instrument Sans"', 'sans-serif'],
+        'body': ['"Instrument Sans"', 'sans-serif'],
+        'label': ['"Instrument Sans"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['40px', { lineHeight: '48px', letterSpacing: '-0.5px', fontWeight: '400' }],
+        'display-lg-mobile': ['28px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '400' }],
+        'headline-lg': ['32px', { lineHeight: '40px', letterSpacing: '-0.25px', fontWeight: '400' }],
+        'headline-md': ['24px', { lineHeight: '32px', letterSpacing: '0px', fontWeight: '400' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'label-md': ['13px', { lineHeight: '18px', letterSpacing: '0.1px', fontWeight: '500' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '220ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Alata&amp;family=Instrument+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-background text-navy font-body">
+  <div class="min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
+    <!-- Persistent Top Navigation Bar -->
+    <header class="sticky top-0 z-30 w-full bg-surface border-b border-outline">
+      <nav class="max-w-6xl mx-auto px-md md:px-lg h-16 flex items-center justify-between gap-md" aria-label="Primary navigation">
+        <a href="../event-catalog/EventCatalog.html" class="flex items-center gap-sm shrink-0 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-violet rounded-button">
+          <span class="inline-flex items-center justify-center w-9 h-9 rounded-button bg-violet text-white">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">hub</span>
+          </span>
+          <span class="font-headline text-title-lg font-bold text-navy tracking-tight">CampusConnect</span>
+        </a>
+
+        <div class="hidden md:flex items-center gap-lg">
+          <a href="../event-catalog/EventCatalog.html" class="font-label text-label-lg text-slate hover:text-navy py-md transition-colors duration-state-change ease-state-change" data-design-text-token="label-lg">Explore Events</a>
+          <a href="RegistrationConfirmation.html" aria-current="page" class="font-label text-label-lg text-violet border-b-2 border-violet py-md transition-colors duration-state-change ease-state-change" data-design-text-token="label-lg">My Registrations</a>
+        </div>
+
+        <div class="flex items-center gap-sm">
+          <div class="inline-flex items-center gap-sm pl-xs pr-md py-xs rounded-full bg-surface-muted border border-outline">
+            <span class="inline-flex items-center justify-center w-7 h-7 rounded-full bg-violet-container text-on-violet-container">
+              <span class="material-symbols-outlined text-body-md" aria-hidden="true">person</span>
+            </span>
+            <span class="hidden sm:inline font-label text-label-md text-navy" data-design-text-token="label-md">student1@campus.edu</span>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <!-- Main Content -->
+    <main class="flex-1 max-w-4xl w-full mx-auto px-md md:px-lg py-xl flex flex-col gap-2xl">
+      <!-- Success Confirmation Card -->
+      <section aria-label="Registration confirmation">
+        <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-surface border border-outline rounded-card p-xl shadow-sm flex flex-col items-center text-center gap-md">
+          <!-- Large Green Checkmark Icon -->
+          <div class="w-16 h-16 rounded-full bg-emerald-container text-emerald flex items-center justify-center">
+            <span class="material-symbols-outlined text-display-lg" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">check_circle</span>
+          </div>
+
+          <div class="flex flex-col items-center gap-sm">
+            <!-- Status Pill -->
+            <span data-component-id="chip-badge-confirmed" data-component-type="chip" data-component-variant="assist" class="inline-flex items-center gap-xs px-md py-xs rounded-full bg-emerald-container text-emerald-dark font-label text-label-sm">
+              <span data-design-text-token="label-sm">Confirmed</span>
+            </span>
+
+            <!-- Heading -->
+            <h1 class="font-headline text-headline-lg text-navy text-balance" data-design-text-token="headline-lg">
+              You&#39;re Registered for AI Build Night!
+            </h1>
+
+            <p class="font-body text-body-lg text-slate max-w-prose text-pretty" data-design-text-token="body-lg">
+              A calendar invite and check-in pass have been sent to student1@campus.edu. We&#39;ll see you at Main Seminar Hall.
+            </p>
+          </div>
+
+          <!-- Action Button -->
+          <div class="pt-sm">
+            <a href="#my-registrations" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-sm px-lg py-md bg-violet hover:bg-violet-hover text-white rounded-button font-label text-label-lg transition-colors duration-state-change ease-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-violet focus-visible:ring-offset-2">
+              <span data-design-text-token="label-lg">Go to My Registrations</span>
+            </a>
+          </div>
+        </article>
+      </section>
+
+      <!-- My Registrations List -->
+      <section id="my-registrations" class="flex flex-col gap-md" aria-label="My Registrations">
+        <div class="flex items-center justify-between gap-md">
+          <h2 class="font-headline text-headline-md text-navy" data-design-text-token="headline-md">My Registrations</h2>
+          <span class="font-label text-label-md text-slate tabular-nums whitespace-nowrap shrink-0" data-design-text-token="label-md">3 upcoming events</span>
+        </div>
+
+        <div class="flex flex-col gap-md">
+          <!-- Registered Event 1 -->
+          <a href="../event-details/EventDetails.html" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="bg-surface border border-outline hover:border-violet rounded-card p-lg shadow-sm flex flex-col sm:flex-row sm:items-center justify-between gap-md transition-colors duration-state-change ease-state-change">
+            <div class="flex flex-col gap-xs">
+              <h3 class="font-title text-title-md text-navy" data-design-text-token="title-md">AI Build Night</h3>
+              <p class="font-body text-body-md text-slate tabular-nums" data-design-text-token="body-md">Apr 12, 2025 · 5:00 PM · Main Seminar Hall</p>
+            </div>
+            <span data-component-id="chip-badge-confirmed" data-component-type="chip" data-component-variant="assist" class="self-start sm:self-center shrink-0 px-md py-xs rounded-full bg-emerald-container text-emerald-dark font-label text-label-sm">
+              <span data-design-text-token="label-sm">Registered</span>
+            </span>
+          </a>
+
+          <!-- Registered Event 2 -->
+          <a href="../event-details/EventDetails.html" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="bg-surface border border-outline hover:border-violet rounded-card p-lg shadow-sm flex flex-col sm:flex-row sm:items-center justify-between gap-md transition-colors duration-state-change ease-state-change">
+            <div class="flex flex-col gap-xs">
+              <h3 class="font-title text-title-md text-navy" data-design-text-token="title-md">Open Source Sprint</h3>
+              <p class="font-body text-body-md text-slate tabular-nums" data-design-text-token="body-md">Apr 24, 2025 · 2:00 PM · CS Innovation Hub</p>
+            </div>
+            <span data-component-id="chip-badge-confirmed" data-component-type="chip" data-component-variant="assist" class="self-start sm:self-center shrink-0 px-md py-xs rounded-full bg-emerald-container text-emerald-dark font-label text-label-sm">
+              <span data-design-text-token="label-sm">Registered</span>
+            </span>
+          </a>
+
+          <!-- Registered Event 3 -->
+          <a href="../event-details/EventDetails.html" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="bg-surface border border-outline hover:border-violet rounded-card p-lg shadow-sm flex flex-col sm:flex-row sm:items-center justify-between gap-md transition-colors duration-state-change ease-state-change">
+            <div class="flex flex-col gap-xs">
+              <h3 class="font-title text-title-md text-navy" data-design-text-token="title-md">Campus Design Systems Jam</h3>
+              <p class="font-body text-body-md text-slate tabular-nums" data-design-text-token="body-md">May 02, 2025 · 4:30 PM · Design Studio 204</p>
+            </div>
+            <span data-component-id="chip-badge-confirmed" data-component-type="chip" data-component-variant="assist" class="self-start sm:self-center shrink-0 px-md py-xs rounded-full bg-emerald-container text-emerald-dark font-label text-label-sm">
+              <span data-design-text-token="label-sm">Registered</span>
+            </span>
+          </a>
+        </div>
+      </section>
+    </main>
+  </div>
+
+
+</body></html>
