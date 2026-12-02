@@ -1,9 +1,11 @@
 import { useEffect, useMemo, useState } from "react";
 
-const API_URL = (import.meta.env.VITE_API_URL || "http://localhost:8000").replace(
-  /\/$/,
-  "",
-);
+const configuredApiUrl = import.meta.env.VITE_API_URL || "http://localhost:8000";
+const API_URL = (
+  /^https?:\/\//i.test(configuredApiUrl)
+    ? configuredApiUrl
+    : `https://${configuredApiUrl}`
+).replace(/\/$/, "");
 const CATEGORIES = ["All", "AI", "Robotics", "Open Source"];
 
 function Icon({ name, size = 20 }) {
